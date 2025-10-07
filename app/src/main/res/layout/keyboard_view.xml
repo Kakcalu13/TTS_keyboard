@@ -1,0 +1,15 @@
+<android.inputmethodservice.KeyboardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/keyboard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#E8EAED"
+    android:keyBackground="@drawable/key_background"
+    android:keyTextColor="#3C4043"
+    android:keyTextSize="16sp"
+    android:keyPreviewLayout="@layout/key_preview"
+    android:keyPreviewOffset="0dp"
+    android:keyPreviewHeight="60dp"
+    android:popupLayout="@layout/keyboard_popup_layout"
+    android:shadowColor="#00000000"
+    android:shadowRadius="0"/>

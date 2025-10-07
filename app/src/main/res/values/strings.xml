@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ReadAloudKeyboard</string>
+    <string name="label_qm123">\?123</string>
+    <string name="label_abc">ABC</string>
+</resources>
